@@ -1,5 +1,5 @@
 System design for:-
-* Distributed logging
+* [Distributed logging](https://github.com/sovonnath/system-design/wiki/systemdesign)
 * Netflix Recommendation https://netflixtechblog.com/system-architectures-for-personalization-and-recommendation-e081aa94b5d8 
 * AdWord system design
 * Uber
