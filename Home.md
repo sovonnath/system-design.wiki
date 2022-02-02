@@ -7,6 +7,8 @@ System design for:-
 * Food delivery service
 * ESPN
 * Google calendar
+* Distributed web crawler
+* CDN
 
 
 My interviews
